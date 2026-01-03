@@ -1,0 +1,269 @@
+﻿/* 
+   How to make a DnD Character
+   Filename: dndstyles.html
+
+   Author:   Diallo Nabawi
+   Date:  3/7/2022
+ */
+
+
+/* reset styles */
+html {
+    font-size: 19px;
+}
+
+a, article, body, div, figcaption, figure, footer, header, h1,
+h2, h3, h4, div, img, nav, p, ol, li, ul, dl, h3, p, table, thead, tbody, th, td {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    width: auto;
+}
+
+ol, ul {
+    list-style-type: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* body and container */
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ddd;
+    background-color: rgb(0,0,0);
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+}
+h1{
+    color: darkgoldenrod;
+    padding-bottom: 1px;
+}
+h2{
+    padding-top: 1em;
+}
+h1, h2{
+    text-align: center;
+}
+.inner-container {
+    float: right;
+    max-width: 960px;
+    margin: 0 auto;
+    background-color:silver;/*Change color if it doesn't look right to others*/
+    position: relative;
+    overflow: auto;
+}
+
+/* skip navigation link */
+p.skipnavigation a {
+    position: absolute;
+    left: -10000px;
+}
+
+p.skipnavigation a:focus {
+    color: #34180f;
+    background-color: snow;
+    top: 0.4em;
+    left: auto;
+    right: 0.4em;
+    z-index: 2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*Header section*/
+.decorative-image {
+    width: 30%;
+    padding-top: 1em;
+    float: left;
+}
+
+/* site navigation */
+nav.sitenavigation {
+    background-color: dimgrey;
+    text-align: center;
+    overflow: auto;
+    border: 3px solid darkred;
+}
+nav.sitenavigation li {
+    padding: 0.3em 0;
+    display: inline-block;
+}
+
+nav.sitenavigation li a {
+    padding: 0.2em 0.6em;
+    display: inline-block;
+}
+
+nav.sitenavigation a:link {
+    text-decoration: none;
+    color: red;
+}
+
+nav.sitenavigation a:visited {
+    color: darkred;
+}
+
+nav.sitenavigation a:hover, nav.sitenavigation a:focus {
+    color: #ff0000;
+    background-color: white; /*may change the b-c color */
+}
+section a:link {
+    text-decoration-style: solid ;
+    font-style: italic;
+    color: darkblue;
+}
+section a:hover, nav.sitenavigation a:focus {
+    color: #ff0000;
+    background-color: white; /*may change the b-c color */
+}
+
+/*Main Content*/
+.hoe {
+    margin: 0 auto;
+    padding: 1em 1em 2em;
+    position: relative;
+    overflow:auto;
+    text-align: center;
+}
+h2, h3, h4 {
+    padding-bottom: 0.25em;
+    margin: 0;
+    color: red;
+    font-family: "Playfair Display", "Times New Roman", Times, serif;
+}
+h2 {
+    font-size: 1.75em;
+    font-weight: 900;
+}
+h3 {
+    margin: 1.5em 0 0.5em;
+    font-size: 1.25em;
+    clear: both;
+    font-weight: 700;
+    text-align:center;
+}
+h4{
+   
+    color:Background;
+    font-style:italic;
+}
+#char_creation p {
+    color: darkmagenta;
+}
+article p {
+    margin-bottom: 0.5em;
+}
+#bottom{
+    text-align:left;
+}
+article ol {
+    width: 70%;
+    margin: 3em;
+    padding: 1em;
+    text-align: center;
+    list-style-type: disc;
+}
+.class, article dd, .inner-container p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/*Class page*/
+.class, .races {
+    text-align: left;
+   
+}
+.class h2{
+    margin: 0 auto;
+    padding: 1em 1em 2em;
+    position: relative;
+    overflow: auto;
+    text-align: center;
+}
+.class div, .races div {
+    text-align: center;
+    font-size: 23px;
+}
+.accent{
+    font-size: 23px;
+    color:red;
+}
+.class .description, .races .description {
+    margin: 2em;
+    list-style-type: none;
+    color: darkmagenta;
+}
+.class p {
+    color: darkslategray;
+    margin: 1em
+}
+article h3 {
+    margin-left: 2em;
+    margin-bottom: 1em;
+    background-color:bisque;
+}
+
+figure img {
+    width: 30%;
+    padding: 3em;
+    float: left;
+}
+
+/*Abilities Page*/
+.ability p {
+    text-align: center;
+    color: darkcyan;
+}
+article dl {
+    text-align: center;
+}
+article dt {
+    padding-top: 1em;
+
+}
+article dd {
+    color: darkcyan;
+   
+}
+.ability img{
+    width: 40%;
+    padding: 3em;
+}
+
+/*Backstory*/
+iframe {
+    width: 85%;
+    float: right;
+    padding: 1em;
+    margin: 1em;
+}
+.inner-container p {
+    text-align: center;
+    color: darkblue;
+    text-decoration-style: dashed;
+    padding-left: 3em;
+    padding-right: 3em;
+}
+
+/*Race */
+.races h4{
+    text-align:center;
+    font-size: 28px;
+}
+.races figure img {
+    width: 30%;
+    padding-bottom: 8em;
+    margin: 1em;
+    float: left;
+}
+.races p{
+    margin: 1em;
+    padding-top: 2em;
+}
